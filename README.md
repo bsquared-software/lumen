@@ -11,6 +11,8 @@
   <a href="https://bsquared.software"><img src="https://img.shields.io/badge/built%20by-BSquared-3FCB86" alt="Built by BSquared"></a>
 </p>
 
+<p align="center"><img src="docs/images/hero.png" alt="Lumen: your monitors, from the menu bar. Switch displays on and off, set brightness over DDC, pick resolutions and apply presets"></p>
+
 A native macOS menu bar app for the displays on a MacBook. It does the parts of
 BetterDisplay that get used every day, in a friendlier UI:
 
